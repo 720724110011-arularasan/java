@@ -1,28 +1,18 @@
-JAVA INHERITANCE - 10 PROGRAMS
+JAVA DAY 9 - Binary and Number System Programs
 
-Files:
-Q1_EmployeePayroll.java
-Q2_BankAccountUpgrade.java
-Q3_VehicleRental.java
-Q4_StudentResultSystem.java
-Q5_OnlineShoppingProductChain.java
-Q6_UniversityHierarchy.java
-Q7_ShapeAreaCalculator.java
-Q8_HospitalStaffManagement.java
-Q9_NotificationService.java
-Q10_LibraryManagement.java
+Contains 8 separate Java programs for the questions provided.
 
 How to run:
-1. Install a JDK and open this folder in VS Code.
-2. Open the terminal in this folder.
-3. Compile one program:
-   javac Q1_EmployeePayroll.java
-4. Run it:
-   java Q1_EmployeePayroll
+1. Open a terminal in this folder.
+2. Compile one program:
+   javac Q1_BinaryAddition.java
+3. Run it:
+   java Q1_BinaryAddition
 
-Repeat with the matching filename/class name for Q2 to Q10.
-Each program is independent and can be compiled separately.
+Repeat with the required filename/class name for each question.
 
 Note:
-Q6 uses a cleanup() method to demonstrate cleanup order. Java does not
-provide deterministic destructor execution like some other languages.
+- Each file is standalone and has its own class.
+- Q4 checks carry-out overflow for unsigned fixed-width binary addition.
+- Q5 uses manual binary-to-decimal conversion and does not use Integer.parseInt().
+- Q6 checks parity using only the final hexadecimal digit.
